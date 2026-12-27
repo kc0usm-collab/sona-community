@@ -1,0 +1,18 @@
+{
+  "name": "gpt-chat",
+  "about": "Talk with OpenAI's GPT in a window made for screen readers, like Claude Chat. Uses your ChatGPT account, through Sona's Codex",
+  "author": "Brandon",
+  "homepage": "https://github.com/kc0usm-collab/sona-ai-chats",
+  "source": {
+    "type": "github",
+    "owner": "kc0usm-collab",
+    "repo": "sona-ai-chats",
+    "rev": "eeabc4291db37c41624c447d949bc52acfbdb49a",
+    "hash": "sha256-mEqnRbgChQ3roJEKRyTsL/1L5HhR+xtiojaCidrXkJw="
+  },
+  "license": "GPL-3.0-or-later",
+  "recipe": {
+    "kind": "package.nix",
+    "file": "gpt-chat.nix"
+  }
+}
